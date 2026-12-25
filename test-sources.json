@@ -1,0 +1,153 @@
+{
+  "run": {
+    "id": "783070b0-6e14-44de-8d9e-22db4eab9365",
+    "startedAt": "2026-12-17T11:52:16.428Z",
+    "finishedAt": "2026-12-17T11:52:21.377Z",
+    "status": "completed",
+    "queryCount": 6,
+    "providerOutcomes": [
+      {
+        "queryId": "intern:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "intern:vi",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "fresher:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "fresher:vi",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "junior:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "junior:vi",
+        "status": "success",
+        "resultCount": 10
+      }
+    ],
+    "pagesAttempted": 0,
+    "pagesFetched": 0,
+    "failedPages": 0,
+    "leadsExtracted": 0,
+    "failures": []
+  },
+  "discoveredUrls": [
+    {
+      "url": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+      "title": "RAKUNA is looking for a Software Engineer Intern in Hanoi, Vietnam",
+      "snippet": "We are looking for a motivated and enthusiastic Software Engineer Interns to join our team!",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "RAKUNA is looking for a Software Engineer Intern in Hanoi, Vietnam",
+          "snippet": "We are looking for a motivated and enthusiastic Software Engineer Interns to join our team!"
+        }
+      ]
+    },
+    {
+      "url": "https://ahaslides.com/jobs/software-engineer-internship-hanoi-based/",
+      "title": "Software Engineer Internship (Hanoi-based) - AhaSlides",
+      "snippet": "Location: AhaSlides Hanoi Office (Vietnam). Working hours: Vietnam business hours (Monday–Friday).",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "Software Engineer Internship (Hanoi-based) - AhaSlides",
+          "snippet": "Location: AhaSlides Hanoi Office (Vietnam). Working hours: Vietnam business hours (Monday–Friday)."
+        }
+      ]
+    },
+    {
+      "url": "https://cystack.net/careers/swe-mobile-intern",
+      "title": "Thực tập sinh phát triển phần mềm - Mobile · CyStack Careers",
+      "snippet": "Đang là sinh viên từ năm thứ 2 các trường công nghệ/kỹ thuật tại Hà Nội · Chương trình thực tập tại CyStack được thiết kế dành cho các tài năng trẻ đam mê an ninh mạng và phát triển phần…",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "Thực tập sinh phát triển phần mềm - Mobile · CyStack Careers",
+          "snippet": "Đang là sinh viên từ năm thứ 2 các trường công nghệ/kỹ thuật tại Hà Nội · Chương trình thực tập tại CyStack được thiết kế dành cho các tài năng trẻ đam mê an ninh mạng và phát triển phần…"
+        }
+      ]
+    },
+    {
+      "url": "https://www.avepoint.com/careers/job-detail?gh_jid=6200673",
+      "title": "Junior Software Developer - Hanoi | Careers | AvePoint",
+      "snippet": "Location: · Hanoi, Hanoi, Vietnam · Department: · Technology · Posted Date: · 8/6/2026",
+      "originatingQueryIds": [
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:en",
+          "title": "Junior Software Developer - Hanoi | Careers | AvePoint",
+          "snippet": "Location: · Hanoi, Hanoi, Vietnam · Department: · Technology · Posted Date: · 8/6/2026"
+        }
+      ]
+    },
+    {
+      "url": "https://hanoitelecom.com/tuyen-dung/nhan-vien-java-developer-junior/",
+      "title": "Nhân viên Java Developer Junior (NMS) – Hanoi Telecom Corporation",
+      "snippet": "Hà Nội - Telecom: Yêu cầu chuyên môn: thành thạo ngôn ngữ lập trình Java · Tham gia các dự án phần mềm của công ty &amp; đối tác · Triển khai công việc lập trình theo kế hoạch đã được phân…",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "Nhân viên Java Developer Junior (NMS) – Hanoi Telecom Corporation",
+          "snippet": "Hà Nội - Telecom: Yêu cầu chuyên môn: thành thạo ngôn ngữ lập trình Java · Tham gia các dự án phần mềm của công ty &amp; đối tác · Triển khai công việc lập trình theo kế hoạch đã được phân…"
+        }
+      ]
+    },
+    {
+      "url": "https://fujigo-soft.com/career-vn/junior-java-developer/",
+      "title": "Junior Java Developer Jobs - Fujigo Hanoi",
+      "snippet": "Chúng tôi đang tìm kiếm Lập trình viên Java Junior đầy nhiệt huyết và đam mê công nghệ để gia nhập đội ngũ phát triển phần mềm của Fujigo.",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "Junior Java Developer Jobs - Fujigo Hanoi",
+          "snippet": "Chúng tôi đang tìm kiếm Lập trình viên Java Junior đầy nhiệt huyết và đam mê công nghệ để gia nhập đội ngũ phát triển phần mềm của Fujigo."
+        }
+      ]
+    },
+    {
+      "url": "https://careers.base.vn/job/hn-software-engineer-full-stackjunior-8724",
+      "title": "[HN] Software Engineer (Full-stack,Junior) | Thương lượng | Trụ sở - Hà Nội | Base inc",
+      "snippet": "Nộp đơn ứng tuyển công việc này: Địa điểm: Trụ sở - Hà Nội · Phòng ban: Product Department Thời gian ứng tuyển: 03/12 — 31/03/2026",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "[HN] Software Engineer (Full-stack,Junior) | Thương lượng | Trụ sở - Hà Nội | Base inc",
+          "snippet": "Nộp đơn ứng tuyển công việc này: Địa điểm: Trụ sở - Hà Nội · Phòng ban: Product Department Thời gian ứng tuyển: 03/12 — 31/03/2026"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "9f07e77d-f5a9-40d1-a0df-978387478ff4",
+  "profileId": "personal-vietnam-engineering",
+  "startedAt": "2026-12-17T12:34:54.135Z",
+  "finishedAt": "2026-12-17T12:35:01.030Z",
+  "status": "completedWithFailures",
+  "maxPages": 10,
+  "counts": {
+    "discovered": 2,
+    "blocked": 0,
+    "fetched": 0,
+    "jobDetail": 0,
+    "extracted": 0,
+    "expired": 0,
+    "open": 0,
+    "closed": 0,
+    "unknown": 0,
+    "failed": 2,
+    "skipped": 0
+  },
+  "jobs": [],
+  "matches": [],
+  "blocked": [],
+  "failures": [
+    {
+      "url": "https://careers.outpost24.com/jobs/7818695-golang-developer-intern",
+      "stage": "fetch",
+      "status": "httpError",
+      "reason": "Source returned HTTP 410."
+    },
+    {
+      "url": "https://int.bachasoftware.com/vi/jobs/trainee-nodejs-developer-125",
+      "stage": "fetch",
+      "status": "httpError",
+      "reason": "Source returned HTTP 404."
+    }
+  ],
+  "urls": [
+    {
+      "url": "https://careers.outpost24.com/jobs/7818695-golang-developer-intern",
+      "status": "failed",
+      "title": "Golang Developer Intern - Outpost24 Group",
+      "snippet": "We are looking for a Golang Developer Intern to join our team in Hanoi, Vietnam.",
+      "originatingQueryIds": [
+        "technology:backend-developer:go-golang:intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "technology:backend-developer:go-golang:intern:en",
+          "query": {
+            "id": "technology:backend-developer:go-golang:intern:en",
+            "text": "backend developer Go OR Golang intern jobs Hanoi Vietnam",
+            "intent": {
+              "seniority": "intern",
+              "language": "en",
+              "country": "Vietnam",
+              "preferredLocation": "Hanoi",
+              "role": "Backend Developer",
+              "technology": "Go/Golang",
+              "technologies": [
+                "Go",
+                "Golang"
+              ],
+              "kind": "technology"
+            }
+          },
+          "title": "Golang Developer Intern - Outpost24 Group",
+          "snippet": "We are looking for a Golang Developer Intern to join our team in Hanoi, Vietnam."
+        }
+      ],
+      "reason": "Source returned HTTP 410."
+    },
+    {
+      "url": "https://int.bachasoftware.com/vi/jobs/trainee-nodejs-developer-125",
+      "status": "failed",
+      "title": "Trainee: NodeJS Developer | int.bachasoftware.com",
+      "snippet": "Thực tập, học việc tại công ty với công nghệ Node.JS · Tham gia các dự án thử nghiệm theo chỉ dẫn · Nghiên cứu các công nghệ mới theo yêu cầu",
+      "originatingQueryIds": [
+        "technology:backend-developer:node-js-typescript:junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "technology:backend-developer:node-js-typescript:junior:vi",
+          "query": {
+            "id": "technology:backend-developer:node-js-typescript:junior:vi",
+            "text": "lập trình viên backend Node.js OR TypeScript junior tuyển dụng Hanoi Việt Nam",
+            "intent": {
+              "seniority": "junior",
+              "language": "vi",
+              "country": "Vietnam",
+              "preferredLocation": "Hanoi",
+              "role": "Backend Developer",
+              "technology": "Node.js/TypeScript",
+              "technologies": [
+                "Node.js",
+                "TypeScript"
+              ],
+              "kind": "technology"
+            }
+          },
+          "title": "Trainee: NodeJS Developer | int.bachasoftware.com",
+          "snippet": "Thực tập, học việc tại công ty với công nghệ Node.JS · Tham gia các dự án thử nghiệm theo chỉ dẫn · Nghiên cứu các công nghệ mới theo yêu cầu"
+        }
+      ],
+      "reason": "Source returned HTTP 404."
+    }
+  ]
+}

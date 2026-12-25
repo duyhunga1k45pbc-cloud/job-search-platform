@@ -1,0 +1,601 @@
+{
+  "id": "45fc082a-0024-42ab-9ebc-05a17b427c52",
+  "startedAt": "2026-12-17T11:54:09.137Z",
+  "finishedAt": "2026-12-17T11:54:21.327Z",
+  "status": "completedWithFailures",
+  "maxPages": 10,
+  "counts": {
+    "discovered": 7,
+    "blocked": 0,
+    "fetched": 5,
+    "jobDetail": 5,
+    "extracted": 5,
+    "expired": 1,
+    "open": 1,
+    "closed": 0,
+    "unknown": 3,
+    "failed": 2,
+    "skipped": 0
+  },
+  "jobs": [
+    {
+      "id": "33c6bfe8688b3e8e31dde746377494609d6b3de1da48483b0c7a02e9a940f6f4",
+      "sourceUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+      "observedAt": "2026-12-17T11:54:10.708Z",
+      "title": {
+        "status": "observed",
+        "value": "Software Engineer Intern",
+        "provenance": {
+          "sourceUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+          "observedAt": "2026-12-17T11:54:10.708Z",
+          "extractionMethod": "metadata",
+          "fieldPath": "meta.title"
+        }
+      },
+      "employer": {
+        "status": "observed",
+        "value": "Description",
+        "provenance": {
+          "sourceUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+          "observedAt": "2026-12-17T11:54:10.708Z",
+          "extractionMethod": "html",
+          "fieldPath": "visible.employer"
+        }
+      },
+      "description": {
+        "status": "observed",
+        "value": "Job Description Assist in building and/or managing product pipelines including planning, development, and maintenance. Analyze information and evaluate results to choose the best solution to effectively solve problems. Provide quality assurance (QA) support through product testings. Work with peers, managers, and teams to create and support core functional teams - Sales & Marketing, Quality and Customer Success, and Operations. Learn in-depth about how to create a product in a start-up environment. You might be the next entrepreneurial commander for your future start-up!",
+        "provenance": {
+          "sourceUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+          "observedAt": "2026-12-17T11:54:10.708Z",
+          "extractionMethod": "html",
+          "fieldPath": "main.jobDescription"
+        }
+      },
+      "location": {
+        "status": "unknown",
+        "reason": "Location information was not present in the available evidence."
+      },
+      "employmentType": {
+        "status": "unknown",
+        "reason": "Employment type was not available."
+      },
+      "experienceRequirement": {
+        "status": "observed",
+        "value": "of coding in one of the following programming languages including but not limited to: Ruby, C/C++, Java, Python, Go.....",
+        "provenance": {
+          "sourceUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+          "observedAt": "2026-12-17T11:54:10.708Z",
+          "extractionMethod": "html",
+          "fieldPath": "visible.experienceRequirement"
+        }
+      },
+      "postedAt": {
+        "status": "observed",
+        "value": "2026-03-14T07:03:08.459Z",
+        "provenance": {
+          "sourceUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+          "observedAt": "2026-12-17T11:54:10.708Z",
+          "extractionMethod": "metadata",
+          "fieldPath": "datePosted"
+        }
+      },
+      "applicationDeadline": {
+        "status": "observed",
+        "value": "2026-07-15T06:33:56.498Z",
+        "provenance": {
+          "sourceUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+          "observedAt": "2026-12-17T11:54:10.708Z",
+          "extractionMethod": "metadata",
+          "fieldPath": "validThrough"
+        }
+      },
+      "publicationStatus": {
+        "status": "observed",
+        "value": "published",
+        "provenance": {
+          "sourceUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+          "observedAt": "2026-12-17T11:54:10.708Z",
+          "extractionMethod": "metadata",
+          "fieldPath": "datePosted"
+        }
+      },
+      "availability": {
+        "status": "observed",
+        "value": "expired",
+        "provenance": {
+          "sourceUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+          "observedAt": "2026-12-17T11:54:10.708Z",
+          "extractionMethod": "html",
+          "fieldPath": "applicationStatus"
+        }
+      },
+      "roleClassification": {
+        "outcome": "supported",
+        "reason": "Matched software engineering term: \"software engineer\"."
+      },
+      "seniorityClassification": {
+        "outcome": "intern",
+        "reason": "Matched seniority term: \"intern\"."
+      }
+    },
+    {
+      "id": "499de7ce683a0b1ccf2bf2ab72d29e24677750882f258d5b569f7aa535721894",
+      "sourceUrl": "https://ahaslides.com/jobs/software-engineer-internship-hanoi-based/",
+      "observedAt": "2026-12-17T11:54:12.486Z",
+      "title": {
+        "status": "observed",
+        "value": "Software Engineer Internship (Hanoi-based)",
+        "provenance": {
+          "sourceUrl": "https://ahaslides.com/jobs/software-engineer-internship-hanoi-based/",
+          "observedAt": "2026-12-17T11:54:12.486Z",
+          "extractionMethod": "html",
+          "fieldPath": "h1"
+        }
+      },
+      "employer": {
+        "status": "unknown",
+        "reason": "Employer information was not present in the available evidence."
+      },
+      "description": {
+        "status": "observed",
+        "value": "AhaSlides is a SaaS audience engagement platform that helps leaders, educators, and speakers connect with their audiences through real-time interaction. Since",
+        "provenance": {
+          "sourceUrl": "https://ahaslides.com/jobs/software-engineer-internship-hanoi-based/",
+          "observedAt": "2026-12-17T11:54:12.486Z",
+          "extractionMethod": "metadata",
+          "fieldPath": "meta.description"
+        }
+      },
+      "location": {
+        "status": "observed",
+        "value": "AhaSlides Hanoi Office (Vietnam).",
+        "provenance": {
+          "sourceUrl": "https://ahaslides.com/jobs/software-engineer-internship-hanoi-based/",
+          "observedAt": "2026-12-17T11:54:12.486Z",
+          "extractionMethod": "html",
+          "fieldPath": "visible.location"
+        }
+      },
+      "employmentType": {
+        "status": "unknown",
+        "reason": "Employment type was not available."
+      },
+      "experienceRequirement": {
+        "status": "unknown",
+        "reason": "Experience requirements were not available."
+      },
+      "postedAt": {
+        "status": "unknown",
+        "reason": "No publication date was found."
+      },
+      "applicationDeadline": {
+        "status": "unknown",
+        "reason": "Application deadline was not available."
+      },
+      "publicationStatus": {
+        "status": "unknown",
+        "reason": "No publication status or publication date was found."
+      },
+      "availability": {
+        "status": "unknown",
+        "reason": "No explicit application state or usable deadline was found."
+      },
+      "roleClassification": {
+        "outcome": "supported",
+        "reason": "Matched software engineering term: \"software engineer\"."
+      },
+      "seniorityClassification": {
+        "outcome": "intern",
+        "reason": "Matched seniority term: \"internship\"."
+      }
+    },
+    {
+      "id": "1cacd4fac297a43cde501fffdc486ccede10809bcd2bac8abb354c4032d10788",
+      "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+      "observedAt": "2026-12-17T11:54:15.220Z",
+      "title": {
+        "status": "observed",
+        "value": "Thực tập sinh phát triển phần mềm - Mobile",
+        "provenance": {
+          "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+          "observedAt": "2026-12-17T11:54:15.220Z",
+          "extractionMethod": "json-ld",
+          "fieldPath": "title"
+        }
+      },
+      "employer": {
+        "status": "observed",
+        "value": "CyStack",
+        "provenance": {
+          "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+          "observedAt": "2026-12-17T11:54:15.220Z",
+          "extractionMethod": "json-ld",
+          "fieldPath": "hiringOrganization.name"
+        }
+      },
+      "description": {
+        "status": "observed",
+        "value": "Thực tập sinh phát triển phần mềm - Mobile at CyStack. Join a Vietnam based cybersecurity company building products and services that keep hundreds of businesses safer online.",
+        "provenance": {
+          "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+          "observedAt": "2026-12-17T11:54:15.220Z",
+          "extractionMethod": "json-ld",
+          "fieldPath": "description"
+        }
+      },
+      "location": {
+        "status": "observed",
+        "value": "VN",
+        "provenance": {
+          "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+          "observedAt": "2026-12-17T11:54:15.220Z",
+          "extractionMethod": "json-ld",
+          "fieldPath": "jobLocation"
+        }
+      },
+      "employmentType": {
+        "status": "observed",
+        "value": "PART_TIME",
+        "provenance": {
+          "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+          "observedAt": "2026-12-17T11:54:15.220Z",
+          "extractionMethod": "json-ld",
+          "fieldPath": "employmentType"
+        }
+      },
+      "experienceRequirement": {
+        "status": "unknown",
+        "reason": "Experience requirements were not available."
+      },
+      "postedAt": {
+        "status": "observed",
+        "value": "2025-02-05T08:25:00.000Z",
+        "provenance": {
+          "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+          "observedAt": "2026-12-17T11:54:15.220Z",
+          "extractionMethod": "json-ld",
+          "fieldPath": "datePosted"
+        }
+      },
+      "applicationDeadline": {
+        "status": "observed",
+        "value": "2027-02-15T11:51:42.698Z",
+        "provenance": {
+          "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+          "observedAt": "2026-12-17T11:54:15.220Z",
+          "extractionMethod": "json-ld",
+          "fieldPath": "validThrough"
+        }
+      },
+      "publicationStatus": {
+        "status": "observed",
+        "value": "published",
+        "provenance": {
+          "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+          "observedAt": "2026-12-17T11:54:15.220Z",
+          "extractionMethod": "json-ld",
+          "fieldPath": "datePosted"
+        }
+      },
+      "availability": {
+        "status": "observed",
+        "value": "open",
+        "provenance": {
+          "sourceUrl": "https://cystack.net/careers/swe-mobile-intern",
+          "observedAt": "2026-12-17T11:54:15.220Z",
+          "extractionMethod": "json-ld",
+          "fieldPath": "validThrough"
+        }
+      },
+      "roleClassification": {
+        "outcome": "insufficientEvidence",
+        "reason": "No decisive software engineering or unrelated-role evidence was found."
+      },
+      "seniorityClassification": {
+        "outcome": "intern",
+        "reason": "Matched seniority term: \"thuc tap sinh\"."
+      }
+    },
+    {
+      "id": "8f41f5f90f4f5d7f5ff0e0480fc08165b0b62bfc6cef9674383d7e7ef1701b73",
+      "sourceUrl": "https://hanoitelecom.com/tuyen-dung/nhan-vien-java-developer-junior/",
+      "observedAt": "2026-12-17T11:54:19.842Z",
+      "title": {
+        "status": "observed",
+        "value": "Hà Nội - Telecom",
+        "provenance": {
+          "sourceUrl": "https://hanoitelecom.com/tuyen-dung/nhan-vien-java-developer-junior/",
+          "observedAt": "2026-12-17T11:54:19.842Z",
+          "extractionMethod": "html",
+          "fieldPath": "h1"
+        }
+      },
+      "employer": {
+        "status": "observed",
+        "value": "Cổ phần Dịch vụ di động Thế Hệ Mới",
+        "provenance": {
+          "sourceUrl": "https://hanoitelecom.com/tuyen-dung/nhan-vien-java-developer-junior/",
+          "observedAt": "2026-12-17T11:54:19.842Z",
+          "extractionMethod": "html",
+          "fieldPath": "visible.employer"
+        }
+      },
+      "description": {
+        "status": "observed",
+        "value": "Nhân viên Java Developer Junior (NMS) – Hanoi Telecom Corporation Nhân viên Java Developer Junior (NMS) Tầng 3A – Tòa nhà Mỹ Đình Plaza, 138 Trần Bình MÔ TẢ CÔNG VIỆC Thực hiện nhiệm vụ theo yêu cầu của Lãnh đạo phòng. Tham gia các dự án phần mềm của công ty & đối tác Triển khai công việc lập trình theo kế hoạch đã được phân công và đảm bảo hoàn thành đúng tiến độ và chất lượng yêu cầu Thời gian làm việc: T2 – T6, từ 8h30 – 17h30 YÊU CẦU Yêu cầu chuyên môn: thành thạo ngôn ngữ lập trình Java Yêu cầu về kỹ năng lập trình, có khả năng sử dụng một trong các nền tảng sau: Frontend: Angular 6+, Backend: Một trong các Java-based framework sau: Spring Boot, Hibernate/MyBatis, JPA.. DB: MySQL/Oracle Sử dụng thành thạo các tool: Intellij, SQL developer/ PLSQL, Git Hiểu biết hoặc đã làm việc về Elastic search, Redis là một lợi thế Hiểu biết hoặc đã làm việc với Docker là một lợi thế Kinh nghiệm: tối thiểu 1 năm lập trình các nền tảng nêu trên QUYỀN LỢI Mức thu nhập cạnh tranh 12 – 20M, deal theo năng lực Tháng lương thứ 13, Review lương 2 lần/ năm tùy vào kết quả công việc. Thưởng lễ, tết, thưởng dự án Được hưởng đầy đủ 12 ngày nghỉ phép/năm theo quy định của nhà nước “NMS care” bảo hiểm dành riêng cho nhân viên NMS. Nghỉ mát: Theo chính sách của công ty (Tháng 5/6 hàng năm) Môi trường làm việc hiện đại, thân thiện, có nhiều cơ hội phát triển bản thân. Chính sách cho người lao động tuân theo “Bộ luật lao động” tại Việt Nam. LIÊN HỆ Ứng viên vui lòng gửi CV theo địa chỉ: Phòng tuyển dụng Công ty Cổ phần Dịch vụ di động Thế Hệ Mới Trụ sở chính: Tẩng 3A – Mỹ đình Plaza – 138 Trần Bình – Cầu Giấy – HN Người phụ trách : Ms. Kim Anh Số điện thoại : 0965577243 Email : [email protected] chia sẻ: [Sassy_Social_Share] Vị trí tuyển dụng CHUYÊN VIÊN C&B 583 Lạc Long Quân, Tây Hồ, Hà Nội Thực tập sinh Dev (Vietnamobile) 583 Lạc Long Quân, Tây Hồ, Hà Nội Thực tập sinh/Cộng tác viên Pentest Thực tập sinh giám sát – Vận hành hệ thống an toàn thông tin (VNCS) Chuyên viên nhập liệu (NMS) Tầng 3A Mỹ Đình Plaza, 138 Trần Bình, Hà Nội Nhân viên Tester (NMS) Tầng 3A – Tòa nhà Mỹ Đình Plaza, 138 Trần Bình TRỤ SỞ MIỀN BẮC Điện thoại: 024 3572 9833 Địa chỉ 1: Văn phòng Hòa Lạc: Tòa nhà Hanoitelecom, Km 27 Đại Lộ Thăng Long, Xã Hạ Bằng, Thành Phố Hà Nội Địa chỉ 2: Văn phòng Duy Tân: Tầng 6, Tòa nhà Lotus Building, Số 2 Duy Tân, P. Cầu Giấy, TP. Hà Nội Địa chỉ 3: Văn phòng Lạc Long Quân: Số 583 đường Lạc Long Quân, phường Tây Hồ, thành phố Hà Nội CHI NHÁNH ĐÀ NẴNG Điện thoại: 024 5678 889 - Máy lẻ 6 Địa chỉ: Số 121 Đặng Huy Trú, P. Hòa Khánh, TP. Đà Nẵng CHI NHÁNH HỒ CHÍ MINH Điện thoại: 028 56789868 Địa chỉ: Tầng 8, tòa Lottery Tower, số 77 Trần Nhân Tôn, phường An Đông, thành phố Hồ Chí Minh © 2025 HTC. All rights reserved. &times;",
+        "provenance": {
+          "sourceUrl": "https://hanoitelecom.com/tuyen-dung/nhan-vien-java-developer-junior/",
+          "observedAt": "2026-12-17T11:54:19.842Z",
+          "extractionMethod": "html",
+          "fieldPath": "main.jobDescription"
+        }
+      },
+      "location": {
+        "status": "unknown",
+        "reason": "Location information was not present in the available evidence."
+      },
+      "employmentType": {
+        "status": "unknown",
+        "reason": "Employment type was not available."
+      },
+      "experienceRequirement": {
+        "status": "observed",
+        "value": "tối thiểu 1 năm lập trình các nền tảng nêu trên",
+        "provenance": {
+          "sourceUrl": "https://hanoitelecom.com/tuyen-dung/nhan-vien-java-developer-junior/",
+          "observedAt": "2026-12-17T11:54:19.842Z",
+          "extractionMethod": "html",
+          "fieldPath": "visible.experienceRequirement"
+        }
+      },
+      "postedAt": {
+        "status": "unknown",
+        "reason": "No publication date was found."
+      },
+      "applicationDeadline": {
+        "status": "unknown",
+        "reason": "Application deadline was not available."
+      },
+      "publicationStatus": {
+        "status": "unknown",
+        "reason": "No publication status or publication date was found."
+      },
+      "availability": {
+        "status": "unknown",
+        "reason": "No explicit application state or usable deadline was found."
+      },
+      "roleClassification": {
+        "outcome": "insufficientEvidence",
+        "reason": "No decisive software engineering or unrelated-role evidence was found."
+      },
+      "seniorityClassification": {
+        "outcome": "unknown",
+        "reason": "Conflicting target seniority evidence was observed."
+      }
+    },
+    {
+      "id": "1dfa0c293196075f04c2d7dab29ea0147465e3617cc5fafa1a753009ca80cb5e",
+      "sourceUrl": "https://fujigo-soft.com/career-vn/junior-java-developer/",
+      "observedAt": "2026-12-17T11:54:21.223Z",
+      "title": {
+        "status": "observed",
+        "value": "Junior Java Developer",
+        "provenance": {
+          "sourceUrl": "https://fujigo-soft.com/career-vn/junior-java-developer/",
+          "observedAt": "2026-12-17T11:54:21.223Z",
+          "extractionMethod": "html",
+          "fieldPath": "h1"
+        }
+      },
+      "employer": {
+        "status": "observed",
+        "value": "chi trả toàn bộ phí bảo hiểm theo Bộ luật Lao động",
+        "provenance": {
+          "sourceUrl": "https://fujigo-soft.com/career-vn/junior-java-developer/",
+          "observedAt": "2026-12-17T11:54:21.223Z",
+          "extractionMethod": "html",
+          "fieldPath": "visible.employer"
+        }
+      },
+      "description": {
+        "status": "observed",
+        "value": "Chúng tôi đang tìm kiếm Lập trình viên Java Junior đầy nhiệt huyết và đam mê công nghệ để gia nhập đội ngũ phát triển phần mềm của Fujigo. Bạn sẽ được làm việc trong môi trường chuyên nghiệp, tiếp cận các dự án BigData và AI tiên tiến. Trách nhiệm Nghiên cứu, thiết kế và xây dựng các hệ thống và công cụ phần mềm trong nền tảng BigData của chúng tôi để tăng tốc vòng đời, với hoạt động mạnh mẽ và ổn định, khả dụng và có thể mở rộng. Viết mã được thiết kế tốt, có thể kiểm tra, hiệu quả bằng cách sử dụng các phương pháp phát triển phần mềm tốt nhất. Thiết kế kiến trúc hệ thống, liên quan đến nhiều yêu cầu từ các nhóm nội bộ cũng như khách hàng. Thực hiện vai trò lãnh đạo kỹ thuật để đảm bảo các nhóm dự án hoạt động trơn tru bằng cách cung cấp hướng dẫn, phản hồi và ngăn ngừa rủi ro kỹ thuật, giải quyết các vấn đề kỹ thuật. Yêu cầu bắt buộc Có ít nhất 1 năm kinh nghiệm làm việc với Java. Kiến thức đầy đủ về hệ thống cơ sở dữ liệu quan hệ/NoSQL, lập trình hướng đối tượng (OOP) và phát triển ứng dụng web. Quen thuộc với các công cụ phát triển: Git/SVN, Redmine, Eclipse, IntelliJ, Maven, Gradle, v.v. Kinh nghiệm xây dựng, duy trì và gỡ lỗi phần mềm trong môi trường sản xuất. Có khả năng làm việc với ít nhất một trong các framework MVC phổ biến. Sẵn sàng làm việc tại địa điểm khách hàng khi được yêu cầu. Ưu tiên Có khả năng làm việc với một trong các ngôn ngữ khác: Java, PHP, JavaScript, .NET, Python, Golang… Kinh nghiệm làm việc với shell script trong môi trường Linux. Thích nghi, linh hoạt, có kiến thức cập nhật về các thay đổi và xu hướng mới nhất trong phần mềm và công nghệ. Kiến thức về lập trình cơ sở dữ liệu với PL/SQL là một lợi thế. Có khả năng làm việc và phát triển trong môi trường nhanh, học hỏi nhanh chóng và làm chủ các công nghệ và kỹ thuật web đa dạng. Có khả năng ước tính dự án dựa trên tài liệu yêu cầu của người dùng. Kỹ năng quản lý nhóm. Giỏi tiếng Anh, biết tiếng Nhật là một điểm cộng.",
+        "provenance": {
+          "sourceUrl": "https://fujigo-soft.com/career-vn/junior-java-developer/",
+          "observedAt": "2026-12-17T11:54:21.223Z",
+          "extractionMethod": "html",
+          "fieldPath": "main.jobDescription"
+        }
+      },
+      "location": {
+        "status": "unknown",
+        "reason": "Location information was not present in the available evidence."
+      },
+      "employmentType": {
+        "status": "unknown",
+        "reason": "Employment type was not available."
+      },
+      "experienceRequirement": {
+        "status": "observed",
+        "value": "xây dựng, duy trì và gỡ lỗi phần mềm trong môi trường sản xuất.",
+        "provenance": {
+          "sourceUrl": "https://fujigo-soft.com/career-vn/junior-java-developer/",
+          "observedAt": "2026-12-17T11:54:21.223Z",
+          "extractionMethod": "html",
+          "fieldPath": "visible.experienceRequirement"
+        }
+      },
+      "postedAt": {
+        "status": "unknown",
+        "reason": "No publication date was found."
+      },
+      "applicationDeadline": {
+        "status": "unknown",
+        "reason": "Application deadline was not available."
+      },
+      "publicationStatus": {
+        "status": "unknown",
+        "reason": "No publication status or publication date was found."
+      },
+      "availability": {
+        "status": "unknown",
+        "reason": "No explicit application state or usable deadline was found."
+      },
+      "roleClassification": {
+        "outcome": "supported",
+        "reason": "Matched software engineering term: \"lap trinh vien\"."
+      },
+      "seniorityClassification": {
+        "outcome": "junior",
+        "reason": "Matched seniority term: \"junior\"."
+      }
+    }
+  ],
+  "blocked": [],
+  "failures": [
+    {
+      "url": "https://www.avepoint.com/careers/job-detail?gh_jid=6200673",
+      "stage": "fetch",
+      "status": "httpError",
+      "reason": "Source returned HTTP 404."
+    },
+    {
+      "url": "https://careers.base.vn/job/hn-software-engineer-full-stackjunior-8724",
+      "stage": "fetch",
+      "status": "requestBudgetExceeded",
+      "reason": "Outbound request budget exhausted."
+    }
+  ],
+  "urls": [
+    {
+      "url": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+      "status": "extracted",
+      "title": "RAKUNA is looking for a Software Engineer Intern in Hanoi, Vietnam",
+      "snippet": "We are looking for a motivated and enthusiastic Software Engineer Interns to join our team!",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "RAKUNA is looking for a Software Engineer Intern in Hanoi, Vietnam",
+          "snippet": "We are looking for a motivated and enthusiastic Software Engineer Interns to join our team!"
+        }
+      ],
+      "finalUrl": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+      "classification": "jobDetail",
+      "leadCount": 1
+    },
+    {
+      "url": "https://ahaslides.com/jobs/software-engineer-internship-hanoi-based/",
+      "status": "extracted",
+      "title": "Software Engineer Internship (Hanoi-based) - AhaSlides",
+      "snippet": "Location: AhaSlides Hanoi Office (Vietnam). Working hours: Vietnam business hours (Monday–Friday).",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "Software Engineer Internship (Hanoi-based) - AhaSlides",
+          "snippet": "Location: AhaSlides Hanoi Office (Vietnam). Working hours: Vietnam business hours (Monday–Friday)."
+        }
+      ],
+      "finalUrl": "https://ahaslides.com/jobs/software-engineer-internship-hanoi-based/",
+      "classification": "jobDetail",
+      "leadCount": 1
+    },
+    {
+      "url": "https://cystack.net/careers/swe-mobile-intern",
+      "status": "extracted",
+      "title": "Thực tập sinh phát triển phần mềm - Mobile · CyStack Careers",
+      "snippet": "Đang là sinh viên từ năm thứ 2 các trường công nghệ/kỹ thuật tại Hà Nội · Chương trình thực tập tại CyStack được thiết kế dành cho các tài năng trẻ đam mê an ninh mạng và phát triển phần…",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "Thực tập sinh phát triển phần mềm - Mobile · CyStack Careers",
+          "snippet": "Đang là sinh viên từ năm thứ 2 các trường công nghệ/kỹ thuật tại Hà Nội · Chương trình thực tập tại CyStack được thiết kế dành cho các tài năng trẻ đam mê an ninh mạng và phát triển phần…"
+        }
+      ],
+      "finalUrl": "https://cystack.net/careers/swe-mobile-intern",
+      "classification": "jobDetail",
+      "leadCount": 1
+    },
+    {
+      "url": "https://www.avepoint.com/careers/job-detail?gh_jid=6200673",
+      "status": "failed",
+      "title": "Junior Software Developer - Hanoi | Careers | AvePoint",
+      "snippet": "Location: · Hanoi, Hanoi, Vietnam · Department: · Technology · Posted Date: · 8/6/2026",
+      "originatingQueryIds": [
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:en",
+          "title": "Junior Software Developer - Hanoi | Careers | AvePoint",
+          "snippet": "Location: · Hanoi, Hanoi, Vietnam · Department: · Technology · Posted Date: · 8/6/2026"
+        }
+      ],
+      "reason": "Source returned HTTP 404."
+    },
+    {
+      "url": "https://hanoitelecom.com/tuyen-dung/nhan-vien-java-developer-junior/",
+      "status": "extracted",
+      "title": "Nhân viên Java Developer Junior (NMS) – Hanoi Telecom Corporation",
+      "snippet": "Hà Nội - Telecom: Yêu cầu chuyên môn: thành thạo ngôn ngữ lập trình Java · Tham gia các dự án phần mềm của công ty &amp; đối tác · Triển khai công việc lập trình theo kế hoạch đã được phân…",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "Nhân viên Java Developer Junior (NMS) – Hanoi Telecom Corporation",
+          "snippet": "Hà Nội - Telecom: Yêu cầu chuyên môn: thành thạo ngôn ngữ lập trình Java · Tham gia các dự án phần mềm của công ty &amp; đối tác · Triển khai công việc lập trình theo kế hoạch đã được phân…"
+        }
+      ],
+      "finalUrl": "https://hanoitelecom.com/tuyen-dung/nhan-vien-java-developer-junior/",
+      "classification": "jobDetail",
+      "leadCount": 1
+    },
+    {
+      "url": "https://fujigo-soft.com/career-vn/junior-java-developer/",
+      "status": "extracted",
+      "title": "Junior Java Developer Jobs - Fujigo Hanoi",
+      "snippet": "Chúng tôi đang tìm kiếm Lập trình viên Java Junior đầy nhiệt huyết và đam mê công nghệ để gia nhập đội ngũ phát triển phần mềm của Fujigo.",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "Junior Java Developer Jobs - Fujigo Hanoi",
+          "snippet": "Chúng tôi đang tìm kiếm Lập trình viên Java Junior đầy nhiệt huyết và đam mê công nghệ để gia nhập đội ngũ phát triển phần mềm của Fujigo."
+        }
+      ],
+      "finalUrl": "https://fujigo-soft.com/career-vn/junior-java-developer/",
+      "classification": "jobDetail",
+      "leadCount": 1
+    },
+    {
+      "url": "https://careers.base.vn/job/hn-software-engineer-full-stackjunior-8724",
+      "status": "failed",
+      "title": "[HN] Software Engineer (Full-stack,Junior) | Thương lượng | Trụ sở - Hà Nội | Base inc",
+      "snippet": "Nộp đơn ứng tuyển công việc này: Địa điểm: Trụ sở - Hà Nội · Phòng ban: Product Department Thời gian ứng tuyển: 03/12 — 31/03/2026",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "[HN] Software Engineer (Full-stack,Junior) | Thương lượng | Trụ sở - Hà Nội | Base inc",
+          "snippet": "Nộp đơn ứng tuyển công việc này: Địa điểm: Trụ sở - Hà Nội · Phòng ban: Product Department Thời gian ứng tuyển: 03/12 — 31/03/2026"
+        }
+      ],
+      "reason": "Outbound request budget exhausted."
+    }
+  ]
+}

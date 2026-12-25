@@ -1,0 +1,423 @@
+{
+  "profileId": "personal-vietnam-engineering",
+  "queries": [
+    {
+      "id": "general:backend-developer:intern:en",
+      "intent": {
+        "seniority": "intern",
+        "language": "en",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "general",
+        "role": "Backend Developer"
+      },
+      "text": "backend developer intern jobs Hanoi Vietnam"
+    },
+    {
+      "id": "general:backend-developer:intern:vi",
+      "intent": {
+        "seniority": "intern",
+        "language": "vi",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "general",
+        "role": "Backend Developer"
+      },
+      "text": "lập trình viên backend thực tập sinh tuyển dụng Hanoi Việt Nam"
+    },
+    {
+      "id": "technology:backend-developer:python:fresher:en",
+      "intent": {
+        "seniority": "fresher",
+        "language": "en",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "technology",
+        "role": "Backend Developer",
+        "technology": "Python",
+        "technologies": [
+          "Python"
+        ]
+      },
+      "text": "backend developer Python fresher jobs Hanoi Vietnam"
+    },
+    {
+      "id": "technology:backend-developer:python:fresher:vi",
+      "intent": {
+        "seniority": "fresher",
+        "language": "vi",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "technology",
+        "role": "Backend Developer",
+        "technology": "Python",
+        "technologies": [
+          "Python"
+        ]
+      },
+      "text": "lập trình viên backend Python mới ra trường tuyển dụng Hanoi Việt Nam"
+    },
+    {
+      "id": "technology:backend-developer:go-golang:intern:en",
+      "intent": {
+        "seniority": "intern",
+        "language": "en",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "technology",
+        "role": "Backend Developer",
+        "technology": "Go/Golang",
+        "technologies": [
+          "Go",
+          "Golang"
+        ]
+      },
+      "text": "backend developer Go OR Golang intern jobs Hanoi Vietnam"
+    },
+    {
+      "id": "technology:backend-developer:go-golang:intern:vi",
+      "intent": {
+        "seniority": "intern",
+        "language": "vi",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "technology",
+        "role": "Backend Developer",
+        "technology": "Go/Golang",
+        "technologies": [
+          "Go",
+          "Golang"
+        ]
+      },
+      "text": "lập trình viên backend Go OR Golang thực tập sinh tuyển dụng Hanoi Việt Nam"
+    },
+    {
+      "id": "technology:backend-developer:node-js-typescript:junior:en",
+      "intent": {
+        "seniority": "junior",
+        "language": "en",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "technology",
+        "role": "Backend Developer",
+        "technology": "Node.js/TypeScript",
+        "technologies": [
+          "Node.js",
+          "TypeScript"
+        ]
+      },
+      "text": "backend developer Node.js OR TypeScript junior jobs Hanoi Vietnam"
+    },
+    {
+      "id": "technology:backend-developer:node-js-typescript:junior:vi",
+      "intent": {
+        "seniority": "junior",
+        "language": "vi",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "technology",
+        "role": "Backend Developer",
+        "technology": "Node.js/TypeScript",
+        "technologies": [
+          "Node.js",
+          "TypeScript"
+        ]
+      },
+      "text": "lập trình viên backend Node.js OR TypeScript junior tuyển dụng Hanoi Việt Nam"
+    },
+    {
+      "id": "general:software-engineer:intern:en",
+      "intent": {
+        "seniority": "intern",
+        "language": "en",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "general",
+        "role": "Software Engineer"
+      },
+      "text": "software engineer intern jobs Hanoi Vietnam"
+    },
+    {
+      "id": "general:software-engineer:intern:vi",
+      "intent": {
+        "seniority": "intern",
+        "language": "vi",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "general",
+        "role": "Software Engineer"
+      },
+      "text": "kỹ sư phần mềm thực tập sinh tuyển dụng Hanoi Việt Nam"
+    },
+    {
+      "id": "general:full-stack-developer:fresher:en",
+      "intent": {
+        "seniority": "fresher",
+        "language": "en",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "general",
+        "role": "Full-stack Developer"
+      },
+      "text": "full-stack developer fresher jobs Hanoi Vietnam"
+    },
+    {
+      "id": "general:full-stack-developer:fresher:vi",
+      "intent": {
+        "seniority": "fresher",
+        "language": "vi",
+        "country": "Vietnam",
+        "preferredLocation": "Hanoi",
+        "kind": "general",
+        "role": "Full-stack Developer"
+      },
+      "text": "lập trình viên full-stack mới ra trường tuyển dụng Hanoi Việt Nam"
+    }
+  ],
+  "queryCoverage": {
+    "budget": 12,
+    "planned": 12,
+    "executed": 12,
+    "byIntent": {
+      "general": {
+        "planned": 6,
+        "executed": 6
+      },
+      "technology": {
+        "planned": 6,
+        "executed": 6
+      }
+    },
+    "byLanguage": {
+      "en": {
+        "planned": 6,
+        "executed": 6
+      },
+      "vi": {
+        "planned": 6,
+        "executed": 6
+      }
+    },
+    "bySeniority": {
+      "intern": {
+        "planned": 6,
+        "executed": 6
+      },
+      "fresher": {
+        "planned": 4,
+        "executed": 4
+      },
+      "junior": {
+        "planned": 2,
+        "executed": 2
+      }
+    },
+    "byRole": {
+      "Backend Developer": {
+        "planned": 8,
+        "executed": 8
+      },
+      "Software Engineer": {
+        "planned": 2,
+        "executed": 2
+      },
+      "Full-stack Developer": {
+        "planned": 2,
+        "executed": 2
+      }
+    },
+    "byTechnology": {
+      "Python": {
+        "planned": 2,
+        "executed": 2,
+        "technologies": [
+          "Python"
+        ]
+      },
+      "Go/Golang": {
+        "planned": 2,
+        "executed": 2,
+        "technologies": [
+          "Go",
+          "Golang"
+        ]
+      },
+      "Node.js/TypeScript": {
+        "planned": 2,
+        "executed": 2,
+        "technologies": [
+          "Node.js",
+          "TypeScript"
+        ]
+      },
+      "FastAPI": {
+        "planned": 0,
+        "executed": 0,
+        "technologies": [
+          "FastAPI"
+        ]
+      }
+    }
+  },
+  "run": {
+    "id": "e989c834-2e1a-4d56-9d22-43023dd8fb4a",
+    "startedAt": "2026-12-17T12:32:42.547Z",
+    "finishedAt": "2026-12-17T12:32:51.010Z",
+    "status": "completedWithFailures",
+    "queryCount": 12,
+    "providerOutcomes": [
+      {
+        "queryId": "general:backend-developer:intern:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "general:backend-developer:intern:vi",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "technology:backend-developer:python:fresher:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "technology:backend-developer:python:fresher:vi",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "technology:backend-developer:go-golang:intern:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "technology:backend-developer:go-golang:intern:vi",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "technology:backend-developer:node-js-typescript:junior:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "technology:backend-developer:node-js-typescript:junior:vi",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "general:software-engineer:intern:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "general:software-engineer:intern:vi",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "general:full-stack-developer:fresher:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "general:full-stack-developer:fresher:vi",
+        "status": "success",
+        "resultCount": 10
+      }
+    ],
+    "pagesAttempted": 0,
+    "pagesFetched": 0,
+    "failedPages": 0,
+    "leadsExtracted": 0,
+    "failures": [
+      {
+        "stage": "discovery",
+        "reason": "https://123job.vn/viec-lam/lap-trinh-vien-full-stack-JDajOVZl9G: URL task capacityReached."
+      },
+      {
+        "stage": "discovery",
+        "reason": "https://jobsgo.vn/viec-lam-full-stack-developer-tai-ha-noi.html: URL task capacityReached."
+      },
+      {
+        "stage": "discovery",
+        "reason": "https://123job.vn/vi%E1%BB%87c-l%C3%A0m-full-stack-developer-t%E1%BA%A1i-H%C3%A0-N%E1%BB%99i: URL task capacityReached."
+      },
+      {
+        "stage": "discovery",
+        "reason": "https://123job.vn/viec-lam/lap-trinh-vien-fullstack-dr8ZzN0PD4: URL task capacityReached."
+      },
+      {
+        "stage": "discovery",
+        "reason": "https://123job.vn/viec-lam/lap-trinh-vien-full-stack-y9Bw2pOOrA: URL task capacityReached."
+      }
+    ]
+  },
+  "discoveredUrls": [
+    {
+      "url": "https://careers.outpost24.com/jobs/7818695-golang-developer-intern",
+      "title": "Golang Developer Intern - Outpost24 Group",
+      "snippet": "We are looking for a Golang Developer Intern to join our team in Hanoi, Vietnam.",
+      "originatingQueryIds": [
+        "technology:backend-developer:go-golang:intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "technology:backend-developer:go-golang:intern:en",
+          "query": {
+            "id": "technology:backend-developer:go-golang:intern:en",
+            "intent": {
+              "seniority": "intern",
+              "language": "en",
+              "country": "Vietnam",
+              "preferredLocation": "Hanoi",
+              "kind": "technology",
+              "role": "Backend Developer",
+              "technology": "Go/Golang",
+              "technologies": [
+                "Go",
+                "Golang"
+              ]
+            },
+            "text": "backend developer Go OR Golang intern jobs Hanoi Vietnam"
+          },
+          "title": "Golang Developer Intern - Outpost24 Group",
+          "snippet": "We are looking for a Golang Developer Intern to join our team in Hanoi, Vietnam."
+        }
+      ]
+    },
+    {
+      "url": "https://int.bachasoftware.com/vi/jobs/trainee-nodejs-developer-125",
+      "title": "Trainee: NodeJS Developer | int.bachasoftware.com",
+      "snippet": "Thực tập, học việc tại công ty với công nghệ Node.JS · Tham gia các dự án thử nghiệm theo chỉ dẫn · Nghiên cứu các công nghệ mới theo yêu cầu",
+      "originatingQueryIds": [
+        "technology:backend-developer:node-js-typescript:junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "technology:backend-developer:node-js-typescript:junior:vi",
+          "query": {
+            "id": "technology:backend-developer:node-js-typescript:junior:vi",
+            "intent": {
+              "seniority": "junior",
+              "language": "vi",
+              "country": "Vietnam",
+              "preferredLocation": "Hanoi",
+              "kind": "technology",
+              "role": "Backend Developer",
+              "technology": "Node.js/TypeScript",
+              "technologies": [
+                "Node.js",
+                "TypeScript"
+              ]
+            },
+            "text": "lập trình viên backend Node.js OR TypeScript junior tuyển dụng Hanoi Việt Nam"
+          },
+          "title": "Trainee: NodeJS Developer | int.bachasoftware.com",
+          "snippet": "Thực tập, học việc tại công ty với công nghệ Node.JS · Tham gia các dự án thử nghiệm theo chỉ dẫn · Nghiên cứu các công nghệ mới theo yêu cầu"
+        }
+      ]
+    }
+  ]
+}

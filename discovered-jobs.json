@@ -1,0 +1,867 @@
+{
+  "run": {
+    "id": "783070b0-6e14-44de-8d9e-22db4eab9365",
+    "startedAt": "2026-12-17T11:52:16.428Z",
+    "finishedAt": "2026-12-17T11:52:21.377Z",
+    "status": "completed",
+    "queryCount": 6,
+    "providerOutcomes": [
+      {
+        "queryId": "intern:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "intern:vi",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "fresher:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "fresher:vi",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "junior:en",
+        "status": "success",
+        "resultCount": 10
+      },
+      {
+        "queryId": "junior:vi",
+        "status": "success",
+        "resultCount": 10
+      }
+    ],
+    "pagesAttempted": 0,
+    "pagesFetched": 0,
+    "failedPages": 0,
+    "leadsExtracted": 0,
+    "failures": []
+  },
+  "discoveredUrls": [
+    {
+      "url": "https://www.glassdoor.com/Job/hanoi-software-engineering-intern-jobs-SRCH_IL.0,5_IC2757069_KO6,33.htm",
+      "title": "12 software engineering intern Jobs in Hanoi, May 2026 | Glassdoor",
+      "snippet": "Bosch Group Hanoi - Embedded Intern Easy Apply Clarify and Analyze software requirement. Support in low and high level design for software modules.",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "12 software engineering intern Jobs in Hanoi, May 2026 | Glassdoor",
+          "snippet": "Bosch Group Hanoi - Embedded Intern Easy Apply Clarify and Analyze software requirement. Support in low and high level design for software modules."
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/hanoi-software-intern-jobs-SRCH_IL.0,5_IC2757069_KO6,21.htm",
+      "title": "20 software intern Jobs in Hanoi, June 2026 | Glassdoor",
+      "snippet": "We are looking for a Java Developer Intern to join our team in Hanoi, Vietnam.",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "20 software intern Jobs in Hanoi, June 2026 | Glassdoor",
+          "snippet": "We are looking for a Java Developer Intern to join our team in Hanoi, Vietnam."
+        }
+      ]
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/RAKUNA1/743999758187535-software-engineer-intern-open-to-hanoi-hcmc-",
+      "title": "RAKUNA is looking for a Software Engineer Intern in Hanoi, Vietnam",
+      "snippet": "We are looking for a motivated and enthusiastic Software Engineer Interns to join our team!",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "RAKUNA is looking for a Software Engineer Intern in Hanoi, Vietnam",
+          "snippet": "We are looking for a motivated and enthusiastic Software Engineer Interns to join our team!"
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/software-intern-jobs-SRCH_IC2757069_KO0,15.htm",
+      "title": "17 software intern Jobs in Hanoi, October 2026 | Glassdoor",
+      "snippet": "…with agile delivery workflows and modern software quality techniques like TDD, pair programming, etc. Up to 03 extra paid-leave days per year.…",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "17 software intern Jobs in Hanoi, October 2026 | Glassdoor",
+          "snippet": "…with agile delivery workflows and modern software quality techniques like TDD, pair programming, etc. Up to 03 extra paid-leave days per year.…"
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/hanoi-intern-software-jobs-SRCH_IL.0,5_IC2757069_KO6,21.htm",
+      "title": "24 intern software Jobs in Hanoi, July 2026 | Glassdoor",
+      "snippet": "Tuyen Pham Software Engineer II Experience with agile delivery workflows and modern software quality techniques like TDD, pair programming, etc.",
+      "originatingQueryIds": [
+        "intern:en",
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "24 intern software Jobs in Hanoi, July 2026 | Glassdoor",
+          "snippet": "Tuyen Pham Software Engineer II Experience with agile delivery workflows and modern software quality techniques like TDD, pair programming, etc."
+        },
+        {
+          "queryId": "intern:vi",
+          "title": "24 intern software Jobs in Hanoi, July 2026 | Glassdoor",
+          "snippet": "INTERN/FRESHER SOFTWARE ENGINEER (JP): Đối với Intern (Thực tập sinh) được hỗ trợ 3.000.000 VND/tháng+ phụ cấp ăn trưa 900k"
+        }
+      ]
+    },
+    {
+      "url": "https://ahaslides.com/jobs/software-engineer-internship-hanoi-based/",
+      "title": "Software Engineer Internship (Hanoi-based) - AhaSlides",
+      "snippet": "Location: AhaSlides Hanoi Office (Vietnam). Working hours: Vietnam business hours (Monday–Friday).",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "Software Engineer Internship (Hanoi-based) - AhaSlides",
+          "snippet": "Location: AhaSlides Hanoi Office (Vietnam). Working hours: Vietnam business hours (Monday–Friday)."
+        }
+      ]
+    },
+    {
+      "url": "https://www.efinancialcareers.com/jobs-Vietnam-Hanoi-Software_Engineer_Intern.id23882853",
+      "title": "Software Engineer Intern | Hanoi VN",
+      "snippet": "See job details and apply here for this software engineer intern job in Hanoi VN with WorldQuant on eFinancialCareers US.",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "Software Engineer Intern | Hanoi VN",
+          "snippet": "See job details and apply here for this software engineer intern job in Hanoi VN with WorldQuant on eFinancialCareers US."
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.ie/Job/hanoi-software-intern-jobs-SRCH_IL.0,5_IC2757069_KO6,21.htm",
+      "title": "21 software intern jobs in Hanoi, June 2026 | Glassdoor",
+      "snippet": "We are looking for a Java Developer Intern to join our team in Hanoi, Vietnam.",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "21 software intern jobs in Hanoi, June 2026 | Glassdoor",
+          "snippet": "We are looking for a Java Developer Intern to join our team in Hanoi, Vietnam."
+        }
+      ]
+    },
+    {
+      "url": "https://vn.indeed.com/q-internship-software-engineering-l-h%C3%A0-n%E1%BB%99i-vi%E1%BB%87c-l%C3%A0m.html",
+      "title": "9 Internship Software Engineering Jobs, Employment in Hà Nội June 20, 2026 | Indeed",
+      "snippet": "[BSV] Embedded Software Testing Intern (C/C++, Modeling Language) Bosch Group Hà Nội · Accident insurance provided throughout the internship.",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "9 Internship Software Engineering Jobs, Employment in Hà Nội June 20, 2026 | Indeed",
+          "snippet": "[BSV] Embedded Software Testing Intern (C/C++, Modeling Language) Bosch Group Hà Nội · Accident insurance provided throughout the internship."
+        }
+      ]
+    },
+    {
+      "url": "https://startup.jobs/software-engineering-intern-gotit-99650",
+      "title": "Software Engineering Intern at GotIt!",
+      "snippet": "Apply now for Software Engineering Intern job at GotIt! in Hanoi, Vietnam. ––– Do you want to become a real Software Engineer instead of an…",
+      "originatingQueryIds": [
+        "intern:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:en",
+          "title": "Software Engineering Intern at GotIt!",
+          "snippet": "Apply now for Software Engineering Intern job at GotIt! in Hanoi, Vietnam. ––– Do you want to become a real Software Engineer instead of an…"
+        }
+      ]
+    },
+    {
+      "url": "https://vn.indeed.com/q-th%E1%BB%B1c-t%E1%BA%ADp-sinh-it-ph%E1%BA%A7n-c%E1%BB%A9ng-l-h%C3%A0-n%E1%BB%99i-jobs.html",
+      "title": "100+ Thực Tập Sinh IT Phần Cứng Jobs, Employment in Hà Nội October 12, 2026| Indeed",
+      "snippet": "[Remote/HN] 05 Thực tập sinh IT (Phát triển phần mềm) Công Ty TNHH Protean Studios Hà Nội · Tham gia phát triển tính năng cho các sản phẩm của Công ty, từ giao diện, API đến cơ sở dữ liệu.",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "100+ Thực Tập Sinh IT Phần Cứng Jobs, Employment in Hà Nội October 12, 2026| Indeed",
+          "snippet": "[Remote/HN] 05 Thực tập sinh IT (Phát triển phần mềm) Công Ty TNHH Protean Studios Hà Nội · Tham gia phát triển tính năng cho các sản phẩm của Công ty, từ giao diện, API đến cơ sở dữ liệu."
+        }
+      ]
+    },
+    {
+      "url": "https://note8.vn/viec-lam/thuc-tap-sinh-ky-su-phan-mem-intern-software-engineer-tai-ha-noi-k4957l3.html",
+      "title": "14 việc làm Thực tập sinh kỹ sư phần mềm tại Hà Nội [Update 12/10/2026]",
+      "snippet": "Khám phá thêm dành cho doanh nghiệp: Thực tập sinh Kỹ thuật phần mềm (Development Engineer Intern) · Techcombank 3.9★",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "14 việc làm Thực tập sinh kỹ sư phần mềm tại Hà Nội [Update 12/10/2026]",
+          "snippet": "Khám phá thêm dành cho doanh nghiệp: Thực tập sinh Kỹ thuật phần mềm (Development Engineer Intern) · Techcombank 3.9★"
+        }
+      ]
+    },
+    {
+      "url": "https://www.topcv.vn/tim-viec-lam-ky-su-phan-mem-tai-ha-noi-kl1",
+      "title": "Tuyển dụng 188 việc làm Kỹ Sư Phần Mềm tại Hà Nội [Update 17/11/2026]",
+      "snippet": "Khám phá 188 việc làm Kỹ Sư Phần Mềm tại Hà Nội từ những Nhà tuyển dụng uy tín cùng TopCV ngay hôm nay.",
+      "originatingQueryIds": [
+        "intern:vi",
+        "fresher:vi",
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "Tuyển dụng 188 việc làm Kỹ Sư Phần Mềm tại Hà Nội [Update 17/11/2026]",
+          "snippet": "Khám phá 188 việc làm Kỹ Sư Phần Mềm tại Hà Nội từ những Nhà tuyển dụng uy tín cùng TopCV ngay hôm nay."
+        },
+        {
+          "queryId": "fresher:vi",
+          "title": "Tuyển dụng 188 việc làm Kỹ Sư Phần Mềm tại Hà Nội [Update 17/11/2026]",
+          "snippet": "Khám phá 188 việc làm Kỹ Sư Phần Mềm tại Hà Nội từ những Nhà tuyển dụng uy tín cùng TopCV ngay hôm nay."
+        },
+        {
+          "queryId": "junior:vi",
+          "title": "Tuyển dụng 188 việc làm Kỹ Sư Phần Mềm tại Hà Nội [Update 17/11/2026]",
+          "snippet": "Khám phá 188 việc làm Kỹ Sư Phần Mềm tại Hà Nội từ những Nhà tuyển dụng uy tín cùng TopCV ngay hôm nay. 10 - 13 triệu Hà Nội 1 năm"
+        }
+      ]
+    },
+    {
+      "url": "https://viecoi.vn/tim-viec/linh-vuc-it-phan-mem-lap-trinh-211-khu-vuc-ha-noi-62-theo-vi-tri-thuc-tap-internship-3.html",
+      "title": "Tìm việc làm IT Phần mềm, theo vị trí Thực tập sinh tại Hà Nội",
+      "snippet": "ViecOi có 80 tuyển dụng việc làm IT Phần mềm vị trí Thực tập sinh tại Hà Nội. Để trở thành một Thực tập sinh xuất sắc, ngoài những kiến thức chuyên…",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "Tìm việc làm IT Phần mềm, theo vị trí Thực tập sinh tại Hà Nội",
+          "snippet": "ViecOi có 80 tuyển dụng việc làm IT Phần mềm vị trí Thực tập sinh tại Hà Nội. Để trở thành một Thực tập sinh xuất sắc, ngoài những kiến thức chuyên…"
+        }
+      ]
+    },
+    {
+      "url": "https://cystack.net/careers/swe-mobile-intern",
+      "title": "Thực tập sinh phát triển phần mềm - Mobile · CyStack Careers",
+      "snippet": "Đang là sinh viên từ năm thứ 2 các trường công nghệ/kỹ thuật tại Hà Nội · Chương trình thực tập tại CyStack được thiết kế dành cho các tài năng trẻ đam mê an ninh mạng và phát triển phần…",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "Thực tập sinh phát triển phần mềm - Mobile · CyStack Careers",
+          "snippet": "Đang là sinh viên từ năm thứ 2 các trường công nghệ/kỹ thuật tại Hà Nội · Chương trình thực tập tại CyStack được thiết kế dành cho các tài năng trẻ đam mê an ninh mạng và phát triển phần…"
+        }
+      ]
+    },
+    {
+      "url": "https://hacom.vn/tin-tuc/ha-noi-thuc-tap-sinh-ky-thuat-it-phan-cung",
+      "title": "[Hà Nội] Thực Tập Sinh Kỹ Thuật IT (Phần cứng)",
+      "snippet": "HACOM đang tuyển dụng vị trí Thực Tập Sinh Kỹ Thuật IT (Phần cứng), làm việc tại Hà Nội. Chế độ và đãi ngộ tốt, mức lương theo năng lực. Ứng tuyển ngay!",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "[Hà Nội] Thực Tập Sinh Kỹ Thuật IT (Phần cứng)",
+          "snippet": "HACOM đang tuyển dụng vị trí Thực Tập Sinh Kỹ Thuật IT (Phần cứng), làm việc tại Hà Nội. Chế độ và đãi ngộ tốt, mức lương theo năng lực. Ứng tuyển ngay!"
+        }
+      ]
+    },
+    {
+      "url": "https://www.topcv.vn/tim-viec-lam-thuc-tap-sinh-it-tai-ha-noi-kl1",
+      "title": "Tuyển dụng 4 việc làm Thực Tập Sinh It tại Hà Nội [Update 02/12/2026]",
+      "snippet": "Khám phá 4 việc làm Thực Tập Sinh It tại Hà Nội từ những Nhà tuyển dụng uy tín cùng TopCV ngay hôm nay.",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "Tuyển dụng 4 việc làm Thực Tập Sinh It tại Hà Nội [Update 02/12/2026]",
+          "snippet": "Khám phá 4 việc làm Thực Tập Sinh It tại Hà Nội từ những Nhà tuyển dụng uy tín cùng TopCV ngay hôm nay."
+        }
+      ]
+    },
+    {
+      "url": "https://forum.uit.edu.vn/t/tuyen-dung-vi-tri-thuc-tap-sinh-ky-su-phan-mem-cong-ty-tnhh-transcosmos-technology-viet-nam/160075",
+      "title": "Tuyển dụng vị trí Thực tập sinh Kỹ sư Phần mềm – Công ty TNHH transcosmos technology Việt Nam - Việc làm - thực tập - Diễn đàn - Trường Đại học Công nghệ Thông tin",
+      "snippet": "Thứ 2 đến Thứ 6, từ 8:00 sáng đến 5:00 chiều. Bắt đầu thực tập vào đầu tháng 04/2026",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "Tuyển dụng vị trí Thực tập sinh Kỹ sư Phần mềm – Công ty TNHH transcosmos technology Việt Nam - Việc làm - thực tập - Diễn đàn - Trường Đại học Công nghệ Thông tin",
+          "snippet": "Thứ 2 đến Thứ 6, từ 8:00 sáng đến 5:00 chiều. Bắt đầu thực tập vào đầu tháng 04/2026"
+        }
+      ]
+    },
+    {
+      "url": "https://vn.joboko.com/tim-viec-lam-thuc-tap-sinh-it-tai-ha-noi",
+      "title": "Tuyển dụng, tìm việc làm thực tập sinh it tại Hà Nội tháng 2/2026 với 42 việc làm đang tuyển hôm nay - Joboko",
+      "snippet": "Thực tập sinh IT Sales Support: Công Ty TNHH Phần Mềm DTS Việt Nam · Hà Nội · Thương lượng · Sinh viên /Thực tập sinh · Có trợ cấp trong quá trình thực tập",
+      "originatingQueryIds": [
+        "intern:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "intern:vi",
+          "title": "Tuyển dụng, tìm việc làm thực tập sinh it tại Hà Nội tháng 2/2026 với 42 việc làm đang tuyển hôm nay - Joboko",
+          "snippet": "Thực tập sinh IT Sales Support: Công Ty TNHH Phần Mềm DTS Việt Nam · Hà Nội · Thương lượng · Sinh viên /Thực tập sinh · Có trợ cấp trong quá trình thực tập"
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/hanoi-software-engineer-jobs-SRCH_IL.0,5_IM1055_KO6,23.htm",
+      "title": "359 software engineer Jobs in Hanoi, Vietnam, October 2026 | Glassdoor",
+      "snippet": "CMC GLOBAL COMPANY LIMITED Fresher Software Engineer Nắm vững kiến thức cơ bản về một trong các ngôn ngữ lập trình: Java, Javascript, .",
+      "originatingQueryIds": [
+        "fresher:en",
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "359 software engineer Jobs in Hanoi, Vietnam, October 2026 | Glassdoor",
+          "snippet": "CMC GLOBAL COMPANY LIMITED Fresher Software Engineer Nắm vững kiến thức cơ bản về một trong các ngôn ngữ lập trình: Java, Javascript, ."
+        },
+        {
+          "queryId": "junior:en",
+          "title": "359 software engineer Jobs in Hanoi, Vietnam, October 2026 | Glassdoor",
+          "snippet": "Search Software engineer jobs in Hanoi, Vietnam with company ratings &amp; salaries. 359 open jobs for Software engineer in Hanoi."
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/Software-Developer-Fresher-Hanoi-SRCH_KO0,26_IL.27,32_IC2757069.htm",
+      "title": "9 Software Developer Fresher Jobs in Hanoi, September 2026 | Glassdoor",
+      "snippet": "Search Software Developer Fresher jobs in Hanoi with company ratings &amp; salaries. 9 open jobs for Software Developer Fresher in Hanoi.",
+      "originatingQueryIds": [
+        "fresher:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "9 Software Developer Fresher Jobs in Hanoi, September 2026 | Glassdoor",
+          "snippet": "Search Software Developer Fresher jobs in Hanoi with company ratings &amp; salaries. 9 open jobs for Software Developer Fresher in Hanoi."
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/hanoi-software-developer-jobs-SRCH_IL.0,5_IM1055_KO6,24.htm",
+      "title": "342 software developer Jobs in Hanoi, Vietnam, October 2026 | Glassdoor",
+      "snippet": "CMC GLOBAL COMPANY LIMITED Fresher Software Engineer Nắm vững kiến thức cơ bản về một trong các ngôn ngữ lập trình: Java, Javascript, .",
+      "originatingQueryIds": [
+        "fresher:en",
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "342 software developer Jobs in Hanoi, Vietnam, October 2026 | Glassdoor",
+          "snippet": "CMC GLOBAL COMPANY LIMITED Fresher Software Engineer Nắm vững kiến thức cơ bản về một trong các ngôn ngữ lập trình: Java, Javascript, ."
+        },
+        {
+          "queryId": "junior:en",
+          "title": "342 software developer Jobs in Hanoi, Vietnam, October 2026 | Glassdoor",
+          "snippet": "AvePoint Junior Software Developer - Hanoi Easy Apply Proven experience in software development with C#/."
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/hanoi-software-developer-fresher-jobs-SRCH_IL.0,5_IC2757069_KO6,32.htm",
+      "title": "11 software developer fresher Jobs in Hanoi, March 2026 | Glassdoor",
+      "snippet": "Search Software developer fresher jobs in Hanoi with company ratings &amp; salaries. 11 open jobs for Software developer fresher in Hanoi.",
+      "originatingQueryIds": [
+        "fresher:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "11 software developer fresher Jobs in Hanoi, March 2026 | Glassdoor",
+          "snippet": "Search Software developer fresher jobs in Hanoi with company ratings &amp; salaries. 11 open jobs for Software developer fresher in Hanoi."
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/vietnam-software-engineer-fresher-jobs-SRCH_IL.0,7_IN251_KO8,33.htm",
+      "title": "18 software engineer fresher Jobs in Vietnam, July 2026 | Glassdoor",
+      "snippet": "Công Ty TNHH Reeracoen Việt Nam Quality Engineer (Mechanical goods/Hanoi) (27951) | WELCOME FRESHER!!",
+      "originatingQueryIds": [
+        "fresher:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "18 software engineer fresher Jobs in Vietnam, July 2026 | Glassdoor",
+          "snippet": "Công Ty TNHH Reeracoen Việt Nam Quality Engineer (Mechanical goods/Hanoi) (27951) | WELCOME FRESHER!!"
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.sg/Job/hanoi-software-engineer-jobs-SRCH_IL.0,5_IC2757069_KO6,23.htm",
+      "title": "377 software engineer jobs in Hanoi, July 2026 | Glassdoor",
+      "snippet": "Search Software engineer jobs in Hanoi with company ratings and salaries. 377 open jobs for Software engineer in Hanoi.",
+      "originatingQueryIds": [
+        "fresher:en",
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "377 software engineer jobs in Hanoi, July 2026 | Glassdoor",
+          "snippet": "Search Software engineer jobs in Hanoi with company ratings and salaries. 377 open jobs for Software engineer in Hanoi."
+        },
+        {
+          "queryId": "junior:en",
+          "title": "377 software engineer jobs in Hanoi, July 2026 | Glassdoor",
+          "snippet": "NMH GLOBAL Nhân viên Thiết kế phần mềm (UI/UX Design Junior) Thiết kế giao diện (UI) và trải nghiệm người dùng (UX) cho ứng dụng mobile (iOS Android)."
+        }
+      ]
+    },
+    {
+      "url": "https://vn.linkedin.com/jobs/software-engineer-jobs",
+      "title": "2,000+ Software Engineer jobs in Vietnam",
+      "snippet": "Today&#x27;s top 2,000+ Software Engineer jobs in Vietnam. Leverage your professional network, and get hired. New Software Engineer jobs added daily.",
+      "originatingQueryIds": [
+        "fresher:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "2,000+ Software Engineer jobs in Vietnam",
+          "snippet": "Today&#x27;s top 2,000+ Software Engineer jobs in Vietnam. Leverage your professional network, and get hired. New Software Engineer jobs added daily."
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/hanoi-software-developer-jobs-SRCH_IL.0,5_IC2757069_KO6,24.htm",
+      "title": "358 software developer Jobs in Hanoi, September 2026 | Glassdoor",
+      "snippet": "LYSA Fresher JavaScript Developer — AI-assisted development Able to deliver a workable piece of software on time.",
+      "originatingQueryIds": [
+        "fresher:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "358 software developer Jobs in Hanoi, September 2026 | Glassdoor",
+          "snippet": "LYSA Fresher JavaScript Developer — AI-assisted development Able to deliver a workable piece of software on time."
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/vietnam-software-developer-fresher-jobs-SRCH_IL.0,7_IN251_KO8,34.htm",
+      "title": "12 software developer fresher Jobs in Vietnam, November 2026 | Glassdoor",
+      "snippet": "ZIGExN VeNtura Fresher/Junior IT Comtor/ Tester (HCM/HN/DN) Supporting the translation of specification documents and facilitating communication…",
+      "originatingQueryIds": [
+        "fresher:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "12 software developer fresher Jobs in Vietnam, November 2026 | Glassdoor",
+          "snippet": "ZIGExN VeNtura Fresher/Junior IT Comtor/ Tester (HCM/HN/DN) Supporting the translation of specification documents and facilitating communication…"
+        }
+      ]
+    },
+    {
+      "url": "https://www.careerjet.vn/software-engineer-jobs",
+      "title": "Software Engineer Jobs in Vietnam | Careerjet",
+      "snippet": "Filter: 22 hours ago · Apply easily · Software Engineer (Data &amp; AI) WorldQuant · Hanoi",
+      "originatingQueryIds": [
+        "fresher:en",
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:en",
+          "title": "Software Engineer Jobs in Vietnam | Careerjet",
+          "snippet": "Filter: 22 hours ago · Apply easily · Software Engineer (Data &amp; AI) WorldQuant · Hanoi"
+        },
+        {
+          "queryId": "junior:en",
+          "title": "Software Engineer Jobs in Vietnam | Careerjet",
+          "snippet": "Filter: HN] (Junior/Middle) Software engineer - Dự án Khối Nhà nước | Flexible Onboarding Base · Hanoi"
+        }
+      ]
+    },
+    {
+      "url": "https://jobsgo.vn/viec-lam-ky-su-phan-mem-tai-ha-noi.html",
+      "title": "Tuyển dụng 10 việc làm Kỹ Sư Phần Mềm tại Hà Nội T11/2025 | JobsGO",
+      "snippet": "Tuyển dụng 10 việc làm Kỹ Sư Phần Mềm tại Hà Nội tháng 11. Trang tìm việc làm JobsGO tuyển dụng trình độ chuyên môn từ nhân viên, chuyên viên, trưởng…",
+      "originatingQueryIds": [
+        "fresher:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:vi",
+          "title": "Tuyển dụng 10 việc làm Kỹ Sư Phần Mềm tại Hà Nội T11/2025 | JobsGO",
+          "snippet": "Tuyển dụng 10 việc làm Kỹ Sư Phần Mềm tại Hà Nội tháng 11. Trang tìm việc làm JobsGO tuyển dụng trình độ chuyên môn từ nhân viên, chuyên viên, trưởng…"
+        }
+      ]
+    },
+    {
+      "url": "https://www.careerlink.vn/tim-viec-lam-tai/ha-noi/HN/c/cntt-phan-mem/19",
+      "title": "Tuyển dụng, tìm việc làm CNTT - Phần mềm tại Hà Nội [Updated 17/11/2026]",
+      "snippet": "Tìm thấy 119 việc làm tuyển dụng CNTT - Phần mềm tại Hà Nội - Trang 1. Tìm Việc Làm &amp; Tuyển Dụng.",
+      "originatingQueryIds": [
+        "fresher:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:vi",
+          "title": "Tuyển dụng, tìm việc làm CNTT - Phần mềm tại Hà Nội [Updated 17/11/2026]",
+          "snippet": "Tìm thấy 119 việc làm tuyển dụng CNTT - Phần mềm tại Hà Nội - Trang 1. Tìm Việc Làm &amp; Tuyển Dụng."
+        }
+      ]
+    },
+    {
+      "url": "https://careerviet.vn/viec-lam/ky-su-phan-mem-tai-ha-noi-kl4-vi.html",
+      "title": "Tuyển dụng 14 việc làm kỹ sư phần mềm tại Hà Nội MỚI 10/2026 - CareerViet.vn",
+      "snippet": "Đăng tuyển, Tìm ứng viên",
+      "originatingQueryIds": [
+        "fresher:vi",
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:vi",
+          "title": "Tuyển dụng 14 việc làm kỹ sư phần mềm tại Hà Nội MỚI 10/2026 - CareerViet.vn",
+          "snippet": "Đăng tuyển, Tìm ứng viên"
+        },
+        {
+          "queryId": "junior:vi",
+          "title": "Tuyển dụng 14 việc làm kỹ sư phần mềm tại Hà Nội MỚI 10/2026 - CareerViet.vn",
+          "snippet": "Hà Nội · Hồ Chí Minh · Hạn nộp: 26-11-2026 · Cập nhật: 27-10-2026 · CNTT - Phần mềm · Cơ khí / Ô tô / Tự động hóa · Ứng tuyển ngay"
+        }
+      ]
+    },
+    {
+      "url": "https://careerviet.vn/viec-lam/cntt-phan-mem-tai-ha-noi-c1l4-vi.html",
+      "title": "Tuyển dụng 327 việc làm CNTT - Phần mềm tại Hà Nội MỚI 10/2026 - CareerViet.vn",
+      "snippet": "Tuyển dụng 327 việc làm CNTT - Phần mềm tại Hà Nội cập nhập mới nhất 10/2026 từ các doanh nghiệp uy tín, lương cao, phúc lợi tốt.",
+      "originatingQueryIds": [
+        "fresher:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:vi",
+          "title": "Tuyển dụng 327 việc làm CNTT - Phần mềm tại Hà Nội MỚI 10/2026 - CareerViet.vn",
+          "snippet": "Tuyển dụng 327 việc làm CNTT - Phần mềm tại Hà Nội cập nhập mới nhất 10/2026 từ các doanh nghiệp uy tín, lương cao, phúc lợi tốt."
+        }
+      ]
+    },
+    {
+      "url": "https://vieclam.tv/itphanmem/hanoi/jhjd",
+      "title": "Tuyển dụng Tuyển Kỹ Sư Phần Mềm- đăng tuyển dụng miễn phí",
+      "snippet": "-Kinh nghiệm tối thiểu 1 năm vị trí kỹ sư phần mềm máy tính các công ty có quy mô lớn -Có Docker, Kubernetes là một lợi thế -Có thể sử dụng một trong…",
+      "originatingQueryIds": [
+        "fresher:vi",
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:vi",
+          "title": "Tuyển dụng Tuyển Kỹ Sư Phần Mềm- đăng tuyển dụng miễn phí",
+          "snippet": "-Kinh nghiệm tối thiểu 1 năm vị trí kỹ sư phần mềm máy tính các công ty có quy mô lớn -Có Docker, Kubernetes là một lợi thế -Có thể sử dụng một trong…"
+        },
+        {
+          "queryId": "junior:vi",
+          "title": "Tuyển dụng Tuyển Kỹ Sư Phần Mềm- đăng tuyển dụng miễn phí",
+          "snippet": "…một lợi thế -Có thể sử dụng một trong các ngôn ngữ lập trình: nodejs hoặc Python -Có tư duy nhạy bén, tư duy hệ thống -Khả năng làm việc độc lập cao."
+        }
+      ]
+    },
+    {
+      "url": "https://careerviet.vn/viec-lam/ky-su-phan-mem-k-vi.html",
+      "title": "Tuyển dụng 69 việc làm kỹ sư phần mềm MỚI 13/12/2026 - CareerViet.vn",
+      "snippet": "Công ty Cổ phần Tập đoàn Meey Land: Hà Nội · Hạn nộp: 31-12-2026 · Cập nhật: 08-12-2026 · CNTT - Phần mềm · Bất động sản",
+      "originatingQueryIds": [
+        "fresher:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:vi",
+          "title": "Tuyển dụng 69 việc làm kỹ sư phần mềm MỚI 13/12/2026 - CareerViet.vn",
+          "snippet": "Công ty Cổ phần Tập đoàn Meey Land: Hà Nội · Hạn nộp: 31-12-2026 · Cập nhật: 08-12-2026 · CNTT - Phần mềm · Bất động sản"
+        }
+      ]
+    },
+    {
+      "url": "https://vn.indeed.com/q-tri%E1%BB%83n-khai-ph%E1%BA%A7n-m%E1%BB%81m-l-h%C3%A0-n%E1%BB%99i-vi%E1%BB%87c-l%C3%A0m.html",
+      "title": "1,000+ Triển Khai Phần Mềm Jobs, Employment in Hà Nội December 1, 2026| Indeed",
+      "snippet": "Salary Search: Tuyển Nhân viên triển khai phần mềm 2020 salaries in Hà Nội · Thực hiện nhiệm vụ theo yêu cầu của Lãnh đạo phòng.",
+      "originatingQueryIds": [
+        "fresher:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:vi",
+          "title": "1,000+ Triển Khai Phần Mềm Jobs, Employment in Hà Nội December 1, 2026| Indeed",
+          "snippet": "Salary Search: Tuyển Nhân viên triển khai phần mềm 2020 salaries in Hà Nội · Thực hiện nhiệm vụ theo yêu cầu của Lãnh đạo phòng."
+        }
+      ]
+    },
+    {
+      "url": "https://haianhjsc.vn/tuyen-dung-ky-su-phan-mem.html",
+      "title": "Tuyển dụng Kỹ sư phần mềm",
+      "snippet": "THÔNG BÁO TUYỂN DỤNG: Kỹ sư phần mềm Địa điểm làm việc: Trung tâm nghiên cứu, sản xuất công nghệ cao Nova Energy – Khu CNC Hòa Lạc (có xe…",
+      "originatingQueryIds": [
+        "fresher:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:vi",
+          "title": "Tuyển dụng Kỹ sư phần mềm",
+          "snippet": "THÔNG BÁO TUYỂN DỤNG: Kỹ sư phần mềm Địa điểm làm việc: Trung tâm nghiên cứu, sản xuất công nghệ cao Nova Energy – Khu CNC Hòa Lạc (có xe…"
+        }
+      ]
+    },
+    {
+      "url": "https://vn.indeed.com/q-nh%C3%A2n-vi%C3%AAn-kinh-doanh-ph%E1%BA%A7n-m%E1%BB%81m-l-h%C3%A0-n%E1%BB%99i-vi%E1%BB%87c-l%C3%A0m.html",
+      "title": "17 Nhân Viên Kinh Doanh Phần Mềm Jobs, Employment in Hà Nội July 25, 2026 | Indeed",
+      "snippet": "Nhân Viên Kinh Doanh Phần Mềm Nghỉ T7,CN Đầu tư nghiên cứu và phát triển phần mềm... Hà Nội · Ưu tiên ứng vi\u0000ên có kinh nghiệm làm sales, nhân viên kinh doanh, telesales.",
+      "originatingQueryIds": [
+        "fresher:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "fresher:vi",
+          "title": "17 Nhân Viên Kinh Doanh Phần Mềm Jobs, Employment in Hà Nội July 25, 2026 | Indeed",
+          "snippet": "Nhân Viên Kinh Doanh Phần Mềm Nghỉ T7,CN Đầu tư nghiên cứu và phát triển phần mềm... Hà Nội · Ưu tiên ứng vi\u0000ên có kinh nghiệm làm sales, nhân viên kinh doanh, telesales."
+        }
+      ]
+    },
+    {
+      "url": "https://vn.linkedin.com/jobs/junior-software-engineer-jobs",
+      "title": "2,000+ Junior Software Engineer jobs in Vietnam (83 new)",
+      "snippet": "OPSWAT (19) Token Metrics (8) ShopBack (5) Vidaltek (2) Blackwind Software (2) · Ho Chi Minh City (678) Hanoi (550) Đà Nang (54) Haiphong (11) Chí Minh (7)",
+      "originatingQueryIds": [
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:en",
+          "title": "2,000+ Junior Software Engineer jobs in Vietnam (83 new)",
+          "snippet": "OPSWAT (19) Token Metrics (8) ShopBack (5) Vidaltek (2) Blackwind Software (2) · Ho Chi Minh City (678) Hanoi (550) Đà Nang (54) Haiphong (11) Chí Minh (7)"
+        }
+      ]
+    },
+    {
+      "url": "https://www.avepoint.com/careers/job-detail?gh_jid=6200673",
+      "title": "Junior Software Developer - Hanoi | Careers | AvePoint",
+      "snippet": "Location: · Hanoi, Hanoi, Vietnam · Department: · Technology · Posted Date: · 8/6/2026",
+      "originatingQueryIds": [
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:en",
+          "title": "Junior Software Developer - Hanoi | Careers | AvePoint",
+          "snippet": "Location: · Hanoi, Hanoi, Vietnam · Department: · Technology · Posted Date: · 8/6/2026"
+        }
+      ]
+    },
+    {
+      "url": "https://freehire.me/jobs/junior-software-developer-hanoi-avepoint-irnzqu2n",
+      "title": "Junior Software Developer - Hanoi — AvePoint · freehire",
+      "snippet": "Junior developer in Hanoi builds features, fixes bugs, and optimizes code using C#/.NET and SQL databases under senior guidance.",
+      "originatingQueryIds": [
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:en",
+          "title": "Junior Software Developer - Hanoi — AvePoint · freehire",
+          "snippet": "Junior developer in Hanoi builds features, fixes bugs, and optimizes code using C#/.NET and SQL databases under senior guidance."
+        }
+      ]
+    },
+    {
+      "url": "https://jobs.vn.indeed.com/q-hanoi-software-vi%E1%BB%87c-l%C3%A0m.html",
+      "title": "300+ Hanoi Software Jobs, Employment April 5, 2026| Indeed",
+      "snippet": "View all AvePoint jobs - Hà Nội jobs - Junior Software Engineer jobs in Hà Nội · Salary Search: Junior Software Developer - Hanoi salaries in Hà Nội",
+      "originatingQueryIds": [
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:en",
+          "title": "300+ Hanoi Software Jobs, Employment April 5, 2026| Indeed",
+          "snippet": "View all AvePoint jobs - Hà Nội jobs - Junior Software Engineer jobs in Hà Nội · Salary Search: Junior Software Developer - Hanoi salaries in Hà Nội"
+        }
+      ]
+    },
+    {
+      "url": "https://vn.linkedin.com/jobs/junior-software-engineer-jobs?trk=expired_jd_redirect",
+      "title": "2,000+ Junior Software Engineer jobs in Vietnam (113 new)",
+      "snippet": "Today’s top 2,000+ Junior Software Engineer jobs in Vietnam. Leverage your professional network, and get hired. New Junior Software Engineer jobs added daily.",
+      "originatingQueryIds": [
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:en",
+          "title": "2,000+ Junior Software Engineer jobs in Vietnam (113 new)",
+          "snippet": "Today’s top 2,000+ Junior Software Engineer jobs in Vietnam. Leverage your professional network, and get hired. New Junior Software Engineer jobs added daily."
+        }
+      ]
+    },
+    {
+      "url": "https://vn.linkedin.com/jobs/graduate-software-engineer-jobs-hanoi",
+      "title": "574 Graduate Software Engineer jobs in Hanoi, Hanoi, Vietnam (22 new)",
+      "snippet": "Today’s top 574 Graduate Software Engineer jobs in Hanoi, Hanoi, Vietnam. Leverage your professional network, and get hired. New Graduate Software Engineer jobs added daily.",
+      "originatingQueryIds": [
+        "junior:en"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:en",
+          "title": "574 Graduate Software Engineer jobs in Hanoi, Hanoi, Vietnam (22 new)",
+          "snippet": "Today’s top 574 Graduate Software Engineer jobs in Hanoi, Hanoi, Vietnam. Leverage your professional network, and get hired. New Graduate Software Engineer jobs added daily."
+        }
+      ]
+    },
+    {
+      "url": "https://viecday.com/viec-lam/junior-senior-software-engineer-fullstack-2558104/",
+      "title": "Tuyển Junior-Senior Software Engineer Fullstack - CÔNG TY CỔ PHẦN BASE ENTERPRISE",
+      "snippet": "CÔNG TY CỔ PHẦN BASE ENTERPRISE tuyển Junior-Senior Software Engineer Fullstack tại Hà Nội ngành IT Phần mềm - Lập trình.",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "Tuyển Junior-Senior Software Engineer Fullstack - CÔNG TY CỔ PHẦN BASE ENTERPRISE",
+          "snippet": "CÔNG TY CỔ PHẦN BASE ENTERPRISE tuyển Junior-Senior Software Engineer Fullstack tại Hà Nội ngành IT Phần mềm - Lập trình."
+        }
+      ]
+    },
+    {
+      "url": "https://hanoitelecom.com/tuyen-dung/nhan-vien-java-developer-junior/",
+      "title": "Nhân viên Java Developer Junior (NMS) – Hanoi Telecom Corporation",
+      "snippet": "Hà Nội - Telecom: Yêu cầu chuyên môn: thành thạo ngôn ngữ lập trình Java · Tham gia các dự án phần mềm của công ty &amp; đối tác · Triển khai công việc lập trình theo kế hoạch đã được phân…",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "Nhân viên Java Developer Junior (NMS) – Hanoi Telecom Corporation",
+          "snippet": "Hà Nội - Telecom: Yêu cầu chuyên môn: thành thạo ngôn ngữ lập trình Java · Tham gia các dự án phần mềm của công ty &amp; đối tác · Triển khai công việc lập trình theo kế hoạch đã được phân…"
+        }
+      ]
+    },
+    {
+      "url": "https://freehire.me/jobs/ky-su-phan-mem-vmt-holdings-jgurbbyx",
+      "title": "Kỹ sư phần mềm — VMT HOLDINGS · freehire",
+      "snippet": "Viettel High Tech is looking for Junior Software Engineers to join our team in Mỹ Đình, Hanoi.",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "Kỹ sư phần mềm — VMT HOLDINGS · freehire",
+          "snippet": "Viettel High Tech is looking for Junior Software Engineers to join our team in Mỹ Đình, Hanoi."
+        }
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.com/Job/hanoi-java-developer-jobs-SRCH_IL.0,5_IM1055_KO6,20.htm",
+      "title": "168 java developer Jobs in Hanoi, Vietnam, August 2026 | Glassdoor",
+      "snippet": "Công Ty TNHH Mtv Công Nghệ Và Thương Mại Wiinvent Java Developer (Junior) Tham gia phát triển, triển khai và bảo trì các hệ thống phần mềm của công ty.",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "168 java developer Jobs in Hanoi, Vietnam, August 2026 | Glassdoor",
+          "snippet": "Công Ty TNHH Mtv Công Nghệ Và Thương Mại Wiinvent Java Developer (Junior) Tham gia phát triển, triển khai và bảo trì các hệ thống phần mềm của công ty."
+        }
+      ]
+    },
+    {
+      "url": "https://fujigo-soft.com/career-vn/junior-java-developer/",
+      "title": "Junior Java Developer Jobs - Fujigo Hanoi",
+      "snippet": "Chúng tôi đang tìm kiếm Lập trình viên Java Junior đầy nhiệt huyết và đam mê công nghệ để gia nhập đội ngũ phát triển phần mềm của Fujigo.",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "Junior Java Developer Jobs - Fujigo Hanoi",
+          "snippet": "Chúng tôi đang tìm kiếm Lập trình viên Java Junior đầy nhiệt huyết và đam mê công nghệ để gia nhập đội ngũ phát triển phần mềm của Fujigo."
+        }
+      ]
+    },
+    {
+      "url": "https://careers.base.vn/job/hn-software-engineer-full-stackjunior-8724",
+      "title": "[HN] Software Engineer (Full-stack,Junior) | Thương lượng | Trụ sở - Hà Nội | Base inc",
+      "snippet": "Nộp đơn ứng tuyển công việc này: Địa điểm: Trụ sở - Hà Nội · Phòng ban: Product Department Thời gian ứng tuyển: 03/12 — 31/03/2026",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "[HN] Software Engineer (Full-stack,Junior) | Thương lượng | Trụ sở - Hà Nội | Base inc",
+          "snippet": "Nộp đơn ứng tuyển công việc này: Địa điểm: Trụ sở - Hà Nội · Phòng ban: Product Department Thời gian ứng tuyển: 03/12 — 31/03/2026"
+        }
+      ]
+    },
+    {
+      "url": "https://www.topcv.vn/tim-viec-lam-junior-java-developer-tai-ha-noi-kl1",
+      "title": "Tuyển dụng 55 việc làm Junior Java Developer tại Hà Nội [Update 29/09/2026]",
+      "snippet": "Khám phá 55 việc làm Junior Java Developer tại Hà Nội từ những Nhà tuyển dụng uy tín cùng TopCV ngay hôm nay.",
+      "originatingQueryIds": [
+        "junior:vi"
+      ],
+      "searchObservations": [
+        {
+          "queryId": "junior:vi",
+          "title": "Tuyển dụng 55 việc làm Junior Java Developer tại Hà Nội [Update 29/09/2026]",
+          "snippet": "Khám phá 55 việc làm Junior Java Developer tại Hà Nội từ những Nhà tuyển dụng uy tín cùng TopCV ngay hôm nay."
+        }
+      ]
+    }
+  ]
+}

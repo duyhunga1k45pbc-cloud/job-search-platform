@@ -1,0 +1,87 @@
+{
+  "source": "sanitized personal-discovery-v7.json",
+  "jobResults": [
+    {
+      "url": "https://news.ycombinator.com/item?id=50716605",
+      "title": "Ask HN: Who wants to be hired? (December 2026) | Hacker News",
+      "snippet": "Lead developer of Renscore, a live football prediction product using Python."
+    },
+    {
+      "url": "https://www.hirebase.org/company/crossian/jobs/learning-development-specialist-78547d64",
+      "title": "Learning & Development Specialist at Crossian | Hirebase",
+      "snippet": "It is based in the Hanoi Capital Region."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hanoi",
+      "title": "Hanoi - Wikipedia",
+      "snippet": "Jobs are provided by collectively owned organizations and the private sector."
+    },
+    {
+      "url": "https://news.laodong.vn/cong-doan/ha-noi-thua-lao-dong-ky-thuat-1817492.ldo",
+      "title": "Hanoi has a surplus of university workers",
+      "snippet": "In November, Hanoi created jobs for 22,900 workers."
+    },
+    {
+      "url": "https://careersat.tech/jobs/convin-backend-intern",
+      "title": "Backend Intern at Convin for Freshers | CareersAt.Tech",
+      "snippet": "Responsibilities include code in Golang or Python."
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/RAKUNA1/743999787243821-software-engineer-intern-open-to-hanoi-hcmc-",
+      "title": "RAKUNA is looking for a Software Engineer Intern in Hanoi, Vietnam",
+      "snippet": "Apply now for the Software Engineer Intern opportunity in Hanoi."
+    },
+    {
+      "url": "https://ats.sphinxhireai.com/careers/gravitix-technologies/jobs/4-full-stack-developer-intern",
+      "title": "Full Stack Developer (Intern) at Gravitix Technologies",
+      "snippet": "Work across frontend, backend and APIs while learning how a modern product is built."
+    },
+    {
+      "url": "https://careers.example.com/jobs/backend-intern-hanoi",
+      "title": "Backend Developer Intern — Hanoi",
+      "snippet": "Apply now to build Python backend services in Hanoi."
+    },
+    {
+      "url": "https://careers.example.com/jobs/backend-fresher-hanoi",
+      "title": "Fresher Backend Developer — Hanoi",
+      "snippet": "Hiring a fresher to build Python services in Hanoi."
+    },
+    {
+      "url": "https://careers.example.com/jobs/backend-junior-hanoi",
+      "title": "Junior Backend Developer — Hanoi",
+      "snippet": "Apply now to build Node.js services in Hanoi."
+    },
+    {
+      "url": "https://unknown.example/engineering",
+      "title": "Engineering opportunities",
+      "snippet": "Explore our website."
+    }
+  ],
+  "employerResults": [
+    {
+      "url": "https://careers.vexere.com/job-location/ha-noi/",
+      "title": "Ha Noi – Vexere Careers",
+      "snippet": "Senior Business Development Executive – SaaS Vexere is a Vietnamese technology company."
+    },
+    {
+      "url": "https://vietnamnet.vn/nguoi-tre-duoc-tiep-can-cong-nghe-2569547.html",
+      "title": "Young people access technology, become victims of cybercrime",
+      "snippet": "A report from a national newspaper about technology and employment."
+    },
+    {
+      "url": "https://www.goodfirms.co/directory/country/top-software-development-companies/vietnam",
+      "title": "Top Software Development Companies Vietnam - 2026 Reviews | Goodfirms",
+      "snippet": "Savvycom is headquartered in Hanoi, Vietnam."
+    },
+    {
+      "url": "https://saigontechnology.com/",
+      "title": "Saigon Technology",
+      "snippet": "An AI-native software development company in Vietnam."
+    },
+    {
+      "url": "https://arito.vn/tuyen-dung-nhan-vien-kinh-doanh-phan-mem-saas-business-development-executive/",
+      "title": "Software SaaS Business Development Executive - Arito",
+      "snippet": "A technology company is hiring a business development executive."
+    }
+  ]
+}
